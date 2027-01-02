@@ -24,8 +24,8 @@
   "dependencies": {
     "@actions/core": "^3.0.1",
     "@actions/exec": "^3.0.0",
-    "@github/dependency-submission-toolkit": "^2.0.5",
-    "commander": "^15.0.0",
+    "@github/dependency-submission-toolkit": "^3.0.1",
+    "commander": "^15.1.0",
     "packageurl-js": "^2.0.1"
   },
   "overrides": {
@@ -35,12 +35,12 @@
   },
   "devDependencies": {
     "@types/chai": "^5.2.3",
-    "@vercel/ncc": "^0.45.0",
-    "chai": "^6.2.2",
-    "@yao-pkg/pkg": "^6.22.0",
+    "@vercel/ncc": "^0.45.1",
+    "chai": "^6.3.0",
+    "@yao-pkg/pkg": "^6.27.0",
     "ts-node": "^10.9.2",
-    "typescript": "^7.0.2",
-    "vitest": "^4.1.11"
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   },
   "bin": {
     "cli": "lib/src/executable/cli.js"
